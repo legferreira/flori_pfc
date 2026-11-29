@@ -50,3 +50,34 @@
 .flori-code-input::placeholder {
   color: #d6d0dc;
 }
+.flori-senha {
+  position: relative;
+}
+
+.flori-senha .form-control {
+  padding-right: 3rem;
+}
+
+.flori-senha-botao {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 44px;
+  width: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  color: var(--flori-title);
+  cursor: pointer;
+}
+
+.flori-senha-botao:focus-visible {
+  outline: 2px solid var(--flori-accent);
+  border-radius: 10px;
+}
+
+input[type="password"]::-ms-reveal {
+  display: none;
+}
